@@ -1,0 +1,11 @@
+era,metric,ipl,psl,p_value,verdict
+Era 1: Pure 11v11 (2016–2022),Wides+No-Balls / 100 Balls (↓ better),3.568,3.248,0.00165,PSL Edge
+Era 1: Pure 11v11 (2016–2022),Balls per Bowler Wicket (↓ sharper),21.315,20.041,0.01373,PSL Edge
+Era 1: Pure 11v11 (2016–2022),Shutdown Overs <=4 Runs % (↑ tighter),23.065,24.618,0.00879,PSL Edge
+Era 1: Pure 11v11 (2016–2022),Direct Dismissals: Bowled+LBW % (↑),24.132,28.945,2e-05,PSL Edge
+Era 1: Pure 11v11 (2016–2022),Non-Wicket Dot-Ball Choke % (↑),30.297,30.685,0.13642,Statistical Tie
+Era 2: Rule Split (2023–2026),Wides+No-Balls / 100 Balls (↓ better),4.548,4.022,0.00013,PSL Edge
+Era 2: Rule Split (2023–2026),Balls per Bowler Wicket (↓ sharper),19.833,18.673,0.03927,PSL Edge
+Era 2: Rule Split (2023–2026),Shutdown Overs <=4 Runs % (↑ tighter),17.172,19.052,0.00369,PSL Edge
+Era 2: Rule Split (2023–2026),Direct Dismissals: Bowled+LBW % (↑),21.426,27.923,0.0,PSL Edge
+Era 2: Rule Split (2023–2026),Non-Wicket Dot-Ball Choke % (↑),27.811,28.381,0.06411,Statistical Tie

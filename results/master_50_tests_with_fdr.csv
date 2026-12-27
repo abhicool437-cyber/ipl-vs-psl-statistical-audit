@@ -44,8 +44,8 @@ test_id,pillar,metric,era,test,n_ipl,n_psl,ipl_val,psl_val,diff,effect_size,p_va
 43,Tactical & Knockout,Playoff Chasing Win %,2016-2026,Chi-Square 2x2,42.0,43.0,54.762,44.186,10.576,,0.4484,Statistical Tie,,0.59787,False
 44,Drama & Parity,PoTM Gini per Season (Lower=Deeper Cast),2016-2026,Mann-Whitney U,11.0,11.0,0.208,0.161,0.047,0.57,0.02557,PSL Edge,,0.06618,False
 45,Drama & Parity,Season Win% Std Dev (Lower=More Parity),2016-2026,Mann-Whitney U,11.0,11.0,0.136,0.185,-0.049,-0.669,0.00862,IPL Edge,,0.03161,True
-46,Macro Economics,Per-Team Salary Cap (USD Millions),2026-2027,Verified Macro Ratio,,,,,,,,Pending Verified Input,,,
-47,Macro Economics,Annual Media Rights per Match (USD Millions),2026-2027,Verified Macro Ratio,,,,,,,,Pending Verified Input,,,
-48,Macro Economics,Audience Watch-Minutes per Match (Millions),2026-2027,Verified Macro Ratio,,,,,,,,Pending Verified Input,,,
-49,Macro Economics,League Window Duration (Days),2026-2027,Verified Macro Ratio,,,,,,,,Pending Verified Input,,,
-50,Composite Verdict,4-Persona Sensitivity Score (0-100),2016-2026,Weighted Pillar Index,44.0,44.0,49.65,50.35,-0.7,,,PSL (Weight-Sensitive),Scorecard A (pure cricket only; macro excluded),,
+46,Schedule & Scale,Active Match Days / Season,2016-2026,Mann-Whitney U,11.0,11.0,53.455,25.0,28.455,1.0,7e-05,IPL Longer,Excludes pandemic split-season pauses; raw span saved in CSV,,
+47,Schedule & Scale,Matches per Team / Season,2016-2026,Mann-Whitney U,11.0,11.0,14.832,10.777,4.055,1.0,6e-05,IPL Heavier,Normalized for 8->10 IPL and 5->6->8 PSL team counts,,
+48,Schedule & Scale,Unique Players Used / Season,2016-2026,Mann-Whitney U,11.0,11.0,177.545,116.273,61.273,1.0,8e-05,IPL Larger,Unique striker_key U bowler_key per season,,
+49,Schedule & Scale,Host Venues / Season,2016-2026,Mann-Whitney U,11.0,11.0,9.727,3.182,6.545,0.893,0.00036,IPL Wider,Travel footprint: unique stadiums per season,,
+50,Composite Verdict,4-Persona Sensitivity Score (0-100),2016-2026,Weighted Pillar Index,44.0,44.0,49.65,50.35,-0.7,,,PSL (Weight-Sensitive),Scorecard A (44 pure-cricket tests). FDR equal-weight flips to IPL 50.67 / PSL 49.33.,,
