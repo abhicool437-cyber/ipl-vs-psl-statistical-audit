@@ -1,0 +1,51 @@
+test_id,pillar,metric,era,test,n_ipl,n_psl,ipl_val,psl_val,diff,effect_size,p_value,verdict,note
+1,Batting,Pure 11v11 1st-Innings Score,Era 1 (2016-2022),Mann-Whitney U,416.0,205.0,167.409,161.327,6.082,0.112,0.0229,IPL Edge,Higher = greater batting scoring level
+2,Context,Era2-Era1 Run Rate Shock (DiD),Era 1 vs Era 2,Bootstrap (3000x),,,1.153,0.81,0.342,,0.05267,Statistical Tie,Context only: rule/pitch inflation jump
+3,Batting,200+ 1st-Innings Total %,2016-2026,Chi-Square 2x2,698.0,346.0,25.215,17.63,7.585,,0.00746,IPL Edge,1st innings only avoids chase truncation
+4,Batting,180+ Chase Win %,2016-2026,Chi-Square 2x2,305.0,142.0,34.426,32.394,2.032,,0.7524,Statistical Tie,Higher = stronger chasing nerve
+5,Batting,Ceiling Skew (P95 - Median Score),2016-2026,Bootstrap (3000x),,,56.0,54.75,1.25,,0.792,Statistical Tie,Upper-tail explosive totals
+6,Batting,Legal Balls per Six (Lower=More Power),2016-2026,Chi-Square 2x2,161159.0,78835.0,15.695,17.796,-2.1,,0.0,IPL Edge,
+7,Batting,Boundary Run Share %,2016-2026,Mann-Whitney U,1396.0,692.0,58.625,57.734,0.891,0.058,0.02937,IPL Edge,
+8,Bowling,Non-Wicket Dot-Ball Choke %,2016-2026,Chi-Square 2x2,161159.0,78835.0,29.298,29.747,-0.449,,0.02366,PSL Edge,Higher = tighter bowling squeeze
+9,Batting,Strike-Rotation IQ % (1s & 2s),2016-2026,Chi-Square 2x2,131040.0,64663.0,55.529,54.51,1.019,,2e-05,IPL Edge,
+10,Batting,20+ Run Overs per 100 Overs,2016-2026,Chi-Square 2x2,26642.0,13010.0,2.823,2.314,0.509,,0.00343,IPL Edge,
+11,Batting,Powerplay Runs per Wicket,2016-2026,Bootstrap (3000x),,,35.977,32.405,3.572,,0.01133,IPL Edge,
+12,Batting,Middle-Overs Run Rate (Ov 7-15),2016-2026,Mann-Whitney U,1396.0,692.0,8.302,8.043,0.259,0.075,0.00528,IPL Edge,
+13,Batting,Death-Overs Run Rate (Ov 16-20),2016-2026,Mann-Whitney U,1345.0,658.0,10.417,9.995,0.422,0.048,0.08164,Statistical Tie,
+14,Bowling,Elite Death-Bowler Econ IQR (Lower=Tighter),2016-2026,Levene's Test,17.0,6.0,0.65,0.611,0.039,,0.66419,Statistical Tie,Top 25% death bowlers (min 150 balls)
+15,Batting,Acceleration Ratio (Death/PP RR),2016-2026,Mann-Whitney U,1345.0,658.0,1.299,1.307,-0.009,-0.031,0.25701,Statistical Tie,
+16,Skill Translation,Crossover Batter SR (Lower=Tougher Bowl),2016-2026,Wilcoxon Signed-Rank,26.0,26.0,140.814,139.89,0.924,,0.9403,Statistical Tie,
+17,Skill Translation,Crossover Batter Avg (Lower=Tougher Bowl),2016-2026,Wilcoxon Signed-Rank,26.0,26.0,29.173,29.418,-0.245,,0.59955,Statistical Tie,
+18,Skill Translation,Crossover Runs Above Par/100 (Lower=Stronger Locals),2016-2026,Wilcoxon Signed-Rank,26.0,26.0,-3.14,1.038,-4.178,,0.07957,Statistical Tie,
+19,Skill Translation,Crossover Bowler Econ (Higher=Tougher Bat),2016-2026,Wilcoxon Signed-Rank,30.0,30.0,8.675,8.416,0.259,,0.08794,Statistical Tie,
+20,Skill Translation,Crossover Bowler SR (Higher=Tougher Bat),2016-2026,Wilcoxon Signed-Rank,30.0,30.0,21.862,21.901,-0.038,,0.67328,Statistical Tie,
+21,Batting,Lower-Order #6-#8 Strike Rate,2016-2026,Mann-Whitney U,1044.0,528.0,142.299,139.804,2.496,0.035,0.2589,Statistical Tie,
+22,Batting,Top-3 Run Dependency % (Lower=Deeper),2016-2026,Mann-Whitney U,1396.0,692.0,54.056,51.851,2.205,0.058,0.03117,PSL Edge,
+23,Batting,Unique 50+ Scorers / Team-Match,2016-2026,Mann-Whitney U,98.0,66.0,0.402,0.47,-0.068,-0.296,0.00132,PSL Edge,
+24,Batting,30+@150+ SR Cameos per Innings,2016-2026,Mann-Whitney U,1396.0,692.0,1.234,1.064,0.17,0.09,0.00048,IPL Edge,
+25,Batting,Collapse Rate % (All Out < 120),2016-2026,Chi-Square 2x2,1396.0,692.0,3.582,4.624,-1.043,,0.30073,Statistical Tie,
+26,Bowling,Wides+No-Balls per 100 Balls (Lower=Better),2016-2026,Chi-Square 2x2,167812.0,81749.0,3.965,3.565,0.4,,0.0,PSL Edge,
+27,Bowling,Balls per Bowler Wicket (Lower=Sharper),2016-2026,Chi-Square 2x2,161159.0,78835.0,20.693,19.461,1.233,,0.00119,PSL Edge,
+28,Bowling,Shutdown Overs <=4 Runs %,2016-2026,Chi-Square 2x2,26642.0,13010.0,20.697,22.352,-1.655,,0.00016,PSL Edge,
+29,Bowling,4+ Wicket Hauls per 100 Matches,2016-2026,Mann-Whitney U,698.0,346.0,22.779,26.301,-3.521,-0.033,0.22686,Statistical Tie,
+30,Bowling,Direct Dismissals (Bowled+LBW %),2016-2026,Chi-Square 2x2,7788.0,4051.0,22.997,28.511,-5.515,,0.0,PSL Edge,
+31,Drama & Parity,Nail-Biter Match %,2016-2026,Chi-Square 2x2,698.0,346.0,12.607,13.873,-1.265,,0.63542,Statistical Tie,
+32,Drama & Parity,Last-Over Finish % (2nd Inn Ov 20),2016-2026,Chi-Square 2x2,698.0,346.0,58.309,50.0,8.309,,0.01324,IPL Edge,
+33,Drama & Parity,Tied / Super Over Match %,2016-2026,Chi-Square 2x2,714.0,353.0,1.401,1.133,0.267,,0.93998,Statistical Tie,
+34,Drama & Parity,Toss Bias |Win%-50%| (Lower=Fairer),2016-2026,Bootstrap (3000x),,,2.722,8.092,-5.37,,0.094,Statistical Tie,"Raw win%: IPL=52.7%, PSL=58.1%"
+35,Drama & Parity,Comeback Win % (3+ PP Wkts Lost),2016-2026,Chi-Square 2x2,242.0,126.0,26.033,26.19,-0.157,,1.0,Statistical Tie,
+36,Skill Translation,UAE Same-Stadium 1st-Inn Score,UAE Neutral Venues,Mann-Whitney U,87.0,117.0,162.586,153.607,8.979,0.165,0.04382,IPL Edge,
+37,Skill Translation,UAE Same-Stadium Balls/Six (Lower=Power),UAE Neutral Venues,Chi-Square 2x2,20146.0,26715.0,20.557,20.208,0.349,,0.69274,Statistical Tie,
+38,Skill Translation,UAE Chasing Skew |Win%-50%| (Lower=Balanced),UAE Neutral Venues,Bootstrap (3000x),,,7.471,13.248,-5.777,,0.39267,Statistical Tie,"Raw chase%: IPL=57.5%, PSL=63.2%"
+39,Tactical & Knockout,Pitch Diversity Std Dev (Venues>=10m),2016-2026,Bootstrap (3000x),,,9.201,14.433,-5.232,,0.21067,Statistical Tie,"Venues>=10m: IPL=19, PSL=8"
+40,Tactical & Knockout,Venue Chasing-Bias IQR % (Lower=Uniform),2016-2026,Bootstrap (3000x),,,8.571,20.701,-12.129,,0.23533,Statistical Tie,Lower = consistent bat/chase balance across grounds
+41,Tactical & Knockout,"Playoff Choke Delta (PO - LG RPO, Higher=Less Drop)",2016-2026,Bootstrap (3000x),,,-0.327,-0.035,-0.293,,0.29267,Statistical Tie,"PO matches: IPL=42, PSL=43"
+42,Tactical & Knockout,Playoff Win Margin RPO (Lower=Tighter),2016-2026,Mann-Whitney U,42.0,43.0,1.206,1.201,0.004,-0.033,0.7954,Statistical Tie,
+43,Tactical & Knockout,Playoff Chasing Win %,2016-2026,Chi-Square 2x2,42.0,43.0,54.762,44.186,10.576,,0.4484,Statistical Tie,
+44,Drama & Parity,PoTM Gini per Season (Lower=Deeper Cast),2016-2026,Mann-Whitney U,11.0,11.0,0.208,0.161,0.047,0.57,0.02557,PSL Edge,
+45,Drama & Parity,Season Win% Std Dev (Lower=More Parity),2016-2026,Mann-Whitney U,11.0,11.0,0.136,0.185,-0.049,-0.669,0.00862,IPL Edge,
+46,Macro Economics,Per-Team Salary Cap (USD Millions),2026-2027,Verified Macro Ratio,,,,,,,,Pending Verified Input,
+47,Macro Economics,Annual Media Rights per Match (USD Millions),2026-2027,Verified Macro Ratio,,,,,,,,Pending Verified Input,
+48,Macro Economics,Audience Watch-Minutes per Match (Millions),2026-2027,Verified Macro Ratio,,,,,,,,Pending Verified Input,
+49,Macro Economics,League Window Duration (Days),2026-2027,Verified Macro Ratio,,,,,,,,Pending Verified Input,
+50,Composite Verdict,4-Persona Sensitivity Score (0-100),2016-2026,Weighted Pillar Index,44.0,44.0,49.65,50.35,-0.7,,,PSL (Weight-Sensitive),Scorecard A (pure cricket only; macro excluded)

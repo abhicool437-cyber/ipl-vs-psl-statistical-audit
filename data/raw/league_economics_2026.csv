@@ -1,0 +1,5 @@
+test_id,metric,ipl_val,psl_val,lower_is_better,source_url
+46,Per-Team Salary Cap (USD Millions),,,False,
+47,Annual Media Rights per Match (USD Millions),,,False,
+48,Audience Watch-Minutes per Match (Millions),,,False,
+49,League Window Duration (Days),,,True,

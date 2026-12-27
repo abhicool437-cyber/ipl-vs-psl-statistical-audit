@@ -1,0 +1,7 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+data/raw/*.zip
+data/processed/deliveries_aligned_2016_2026.csv
